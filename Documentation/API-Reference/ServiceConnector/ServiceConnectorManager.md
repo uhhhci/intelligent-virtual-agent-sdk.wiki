@@ -20,9 +20,3 @@ The `ServiceConnectorManager` class is a singleton that manages the connections 
 | `OnDestroySingleton()`          | Callback when the singleton is getting destroyed. |
 | `ResetConnection()`             | Resets the connection to all service connector services. |
 | `SetupConnection()`             | Sets up the connection to all service connector services. |
-
-### Nested Classes
-
-| Class                          | Description                                      |
-|--------------------------------|--------------------------------------------------|
-| `OpenAi`                       | (Commented out) Contains methods to manage the OpenAI API key in system environment variables. |
