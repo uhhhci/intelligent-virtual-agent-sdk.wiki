@@ -30,3 +30,11 @@ The `WebsocketConnection` class manages the WebSocket connection for sending and
 | `Update()`                      | Updates the state of the WebSocket connection.   |
 
 ### Nested Classes
+| Class Name |	Key Properties/Methods	| Purpose |
+|-----------|---------------------------|--------|
+| AudioConfiguration	encoding, sampleRateHertz, languageCode	Configures audio settings for speech-to-text processing.
+WebsocketUTF8Message<T>	message, contents, GetPackage()	Serializes and sends WebSocket messages in UTF-8 format.
+Alternative	words, transcript, confidence	Represents a single transcription alternative with text and confidence.
+|ResultEndTime	seconds, nanos	Tracks the end time of a transcription result.
+TranscriptionResult	alternatives, isFinal, stability, resultEndTime, channelTag, languageCode	Contains the full transcription result, including alternatives and metadata.
+| ChatResult	message_id, delta, done	Represents a chat response from a GPT model, including partial/full text.
