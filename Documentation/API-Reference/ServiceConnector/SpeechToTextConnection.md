@@ -1,6 +1,6 @@
 ## SpeechToTextConnection
 
-The SpeechToTextConnection class handles the recording of audio using a selected microphone and transcribes the recorded audio using a WebSocket connection (Google Cloud STT). It integrates with the [MicrophoneManager](https://git.informatik.uni-hamburg.de/presence/internal/ivh-sdk/packages/ivh-sdk-core/-/wikis/ServiceConnector/MicrophoneManager) for microphone management and [WebsocketConnection](https://git.informatik.uni-hamburg.de/presence/internal/ivh-sdk/packages/ivh-sdk-core/-/wikis/ServiceConnector/WebsocketConnection) for transcription.
+The `SpeechToTextConnection` class handles the recording of audio using a selected microphone and transcribes the recorded audio using a WebSocket connection (Google Cloud STT). It integrates with the [MicrophoneManager](https://git.informatik.uni-hamburg.de/presence/internal/ivh-sdk/packages/ivh-sdk-core/-/wikis/ServiceConnector/MicrophoneManager) for microphone management and [WebsocketConnection](https://git.informatik.uni-hamburg.de/presence/internal/ivh-sdk/packages/ivh-sdk-core/-/wikis/ServiceConnector/WebsocketConnection) for transcription.
 
 ### Properties
 - `websocketService` (WebsocketConnection): Manages the WebSocket connection for transcription.
