@@ -1,0 +1,1 @@
+Intelligent Virtual Agents are one of the core assets of the IVH SDK Core package.
