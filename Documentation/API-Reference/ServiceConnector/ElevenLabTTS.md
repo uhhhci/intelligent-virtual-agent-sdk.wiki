@@ -11,8 +11,8 @@ The `ElevenLabTTS` class handles text-to-speech conversion using the Eleven Labs
 | Method                          | Description                                      |
 |---------------------------------|--------------------------------------------------|
 | `Start()`                       | Initializes the API key by retrieving it from the general model helper. |
-| `SpeakText(string text, AudioSource audioSource, string voiceId | Starts a coroutine to send the text to the Eleven Labs API and play the generated audio. |
-| `SendTextToSpeechRequest(string text, AudioSource audioSource, string voiceId | Coroutine that sends a text-to-speech request to the Eleven Labs API and plays the generated audio. |
+| `SpeakText(string text, AudioSource audioSource, string voiceId)` | Starts a coroutine to send the text to the Eleven Labs API and play the generated audio. |
+| `SendTextToSpeechRequest(string text, AudioSource audioSource, string voiceId)` | Coroutine that sends a text-to-speech request to the Eleven Labs API and plays the generated audio. |
 
 ### Nested Classes
 
