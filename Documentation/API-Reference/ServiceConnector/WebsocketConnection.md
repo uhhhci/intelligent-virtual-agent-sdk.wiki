@@ -28,4 +28,5 @@ The `WebsocketConnection` class manages the WebSocket connection for sending and
 | `StopSTT_Task()`                | Sends a request to stop speech-to-text processing. |
 | `OnApplicationQuit()`           | Disposes of the WebSocket client and cancels tasks when the application quits. |
 | `Update()`                      | Updates the state of the WebSocket connection.   |
-| `OnGUI()`                       | Displays the transcription result on the GUI (currently disabled). |
+
+### Nested Classes
