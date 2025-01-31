@@ -1,13 +1,14 @@
 ---
 title: '  '
 ---
+
 ## MicrophoneManager
 This class manages the microphone selection and GUI. It is used by the Speech-To-Text services.
 
 ### Properties
-- `SelectedMicrophoneDevice ` (string): The currently selected microphone device.
-- `SelectedMicrophone ` (bool): Indicates whether a microphone has been selected.
-- `AutoselectMicrophone ` (bool): Automatically selects the first available microphone on mobile devices.
+- `SelectedMicrophoneDevice` (string): The currently selected microphone device.
+- `SelectedMicrophone` (bool): Indicates whether a microphone has been selected.
+- `AutoselectMicrophone` (bool): Automatically selects the first available microphone on mobile devices.
 
 ### Methods
 
