@@ -7,14 +7,8 @@ This class manages interactions with a local large language model (LLM) using th
 
 ### Methods
 
-| Method          | Description                     |
-|-----------------|---------------------------------|
-| `DoSomething()` | Performs an action.             |
-| `DoSomethingElse(int)` | Performs another action. |
-| `DoSomethingElse(int)` | Performs another action. |
-| `DoSomethingElse(int)` | Performs another action. |
-| `DoSomethingElse(int)` | Performs another action. |
-| `DoSomethingElse(int)` | Performs another action. |
-| `DoSomethingElse(int)` | Performs another action. |
-| `DoSomethingElse(int)` | Performs another action. |
-| `DoSomethingElse(int)` | Performs another action. |
+| Method                          | Description                                      |
+|---------------------------------|--------------------------------------------------|
+| `Awake()`                       | Initializes the conversation history and sets up the response handler. |
+| `SendPrompt(string prompt)`     | Sends a prompt to the LLM and returns the model's response. |
+| `OnResponseHandler(string response)` | Handles the response from the LLM and logs the conversation history. |
