@@ -1,3 +1,6 @@
+---
+title: Documentation
+---
 ## General Information about the SDK
 
 ### Deployment architecture of the SDK
