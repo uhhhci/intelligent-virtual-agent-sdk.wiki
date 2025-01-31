@@ -1,5 +1,4 @@
 ---
 title: Documentation
 ---
-
-## General Information about the SDK
+# General Information about the SDK
