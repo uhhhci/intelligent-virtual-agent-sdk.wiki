@@ -1,3 +1,6 @@
+---
+title: '  '
+---
 ## MicrophoneManager
 This class manages the microphone selection and GUI. It is used by the Speech-To-Text services.
 
