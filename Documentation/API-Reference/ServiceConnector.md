@@ -1,4 +1,2 @@
-
-
-## ServiceConnector
-These are the classes that are used for connecting to services such as TTS, LLMs, STT.
+# ServiceConnector
+The package uses different services for Text-to-Speech (TTS), prompting a Large Language Model (LLM) and Speech-to-Text (STT). This part of the Wiki documents the scripts that are used for connecting to these services.
