@@ -15,4 +15,4 @@ The full detailed documentation of the package and its classes can be found on t
 
 ## Contributing
 For information on how to develop for the package, see:
-[How to develop for Intelligent Virtual Human SDK packages](https://git.informatik.uni-hamburg.de/presence/WP4/intelligent-virtual-humans-sdk/documentation/-/wikis/Development/Packages/HowTo)
+[How to develop for Intelligent Virtual Human SDK packages](https://git.informatik.uni-hamburg.de/presence/internal/ivh-sdk/packages/ivh-sdk-core/-/wikis/Documentation/Development)
