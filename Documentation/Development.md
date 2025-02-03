@@ -1,4 +1,4 @@
-# Development for the package
+# How to develop for the IVH SDK Core Package
 Once you have imported the package from a local location using any of the [suggested methods](https://git.informatik.uni-hamburg.de/presence/internal/ivh-sdk/packages/ivh-sdk-core/-/wikis/Documentation/Installation), you can develop for the package in the same way as for a usual Unity project. However, the difference is that there are now two places where changes can be made. The asset folder of the project and the package for which it is being developed.
 
 ![devforpackage](uploads/683b5fc09002719ccd431da6d77fed63/devforpackage.png)
