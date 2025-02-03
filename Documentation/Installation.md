@@ -1,6 +1,8 @@
 # Adding via Git URL
 To use the package, you will need to integrate it into a Unity project. In the Unity package manager, you can add it with the git URL. This way you can use the package, but be aware that the imported package is immutable and won't be auto-upgraded. To upgrade to a new release, remove the package from the project and add it again.
 
+![Screenshot__204_](uploads/ccaa3dc19ffe56b0b4610fe69d5c1318/Screenshot__204_.png)
+
 # Adding from disk
 ## Import of the package
 There are different options for importing the packages locally.
