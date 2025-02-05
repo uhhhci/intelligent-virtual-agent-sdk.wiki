@@ -1,6 +1,4 @@
----
-title: AgentFacialAnimation
----
+
 
 
 ### AgentFacialAnimation Class
