@@ -1,3 +1,6 @@
+---
+title: Documentation
+---
 # Intelligent Virtual Human SDK Core Documentation
 
 The Intelligent Virtual Human SDK Core is a toolkit for creating and managing intelligent virtual humans within Unity projects. This SDK provides a range of features to facilitate the development of interactive and realistic virtual human simulations.
