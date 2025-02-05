@@ -1,3 +1,6 @@
+---
+title: home/API-Reference/Actions/AgentAction
+---
 ### AgentAction Class
 
 The `AgentAction` class defines various actions that an intelligent virtual agent can perform. These actions include greetings, emotional expressions, and conversational gestures. Each action is represented as a subclass of `AgentAction`.
