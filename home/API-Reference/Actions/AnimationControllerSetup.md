@@ -1,6 +1,4 @@
----
-title: AnimationControllerSetup
----
+
 
 ### AnimationControllerSetup Class
 
