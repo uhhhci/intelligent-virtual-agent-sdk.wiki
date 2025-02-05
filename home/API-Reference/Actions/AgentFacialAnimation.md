@@ -1,3 +1,6 @@
+---
+title: AgentFacialAnimation
+---
 ### AgentFacialAnimation Class
 
 The `AgentFacialAnimation` class defines various facial animations that an intelligent virtual agent can perform. These animations include emotional expressions and cognitive states. Each animation is represented as a subclass of `AgentFacialAnimation`.
