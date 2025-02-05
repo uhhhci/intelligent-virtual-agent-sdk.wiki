@@ -1,6 +1,7 @@
 ---
 title: AnimationControllerSetup
 ---
+
 ### AnimationControllerSetup Class
 
 The `AnimationControllerSetup` class is an editor window tool for setting up animation clips in an Animator Controller. It allows users to assign an Animator Controller, add animation clips, and configure transitions between states.
