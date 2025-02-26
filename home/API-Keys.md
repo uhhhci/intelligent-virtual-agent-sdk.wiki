@@ -12,7 +12,7 @@ The project supports a version of STT and an LMM that can run locally on your ma
 3. Rightclick the BasicServiceTemplate Gameobject and create two empty children Gameobjects. Name them "LocalLLM" and "WhisperSST".
 4. Add the `LlmManager.cs` and `LocalLLMWrapper.cs` scripts to the LocalLLM object and assign the LocalLLM as the manager in the wrapper.
 5. Add the `WhisperManager.cs `and the `WhisperSST.cs` scripts to the WhisperSST object, and assign the Microphone Manager and the Whisper Manager.
-6. TBA
+6. Download the models and add them to their according folder (more information can be found on the respective GitHub pages: [Whisper](https://github.com/Macoron/whisper.unity) and [GPT4All](https://github.com/Macoron/gpt4all.unity)).
 
 
 
