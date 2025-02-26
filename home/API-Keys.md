@@ -36,4 +36,9 @@ The project supports a version of STT and an LMM that can run locally on your ma
 9. Download the created API key to your computer.
 
 
-## etc
+## ElevenLabs
+TBA
+## AzureSpeech
+TBA
+## Gemini
+TBA
