@@ -1,9 +1,12 @@
-# API-Keys
+# Services API-Keys
 For different services this package utilizes, you will need different API keys. On this page, you can read how to obtain them and where to add them in the package for the services to run correctly.
 
 ## UHAM
 
 ## Running STT and LLM locally
+The project supports a version of STT and an LMM that can run locally on your machine. To use these you will need to follow these steps:
+1.
+
 
 ## OpenAI
 1. Get an [OpenAI account](https://platform.openai.com/signup) or make sure you can log into your existing account.
