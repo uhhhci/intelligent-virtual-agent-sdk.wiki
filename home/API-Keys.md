@@ -5,7 +5,7 @@ For different services this package utilizes, you will need different API keys. 
 
 ## Running STT and LLM locally
 The project supports a version of STT and an LMM that can run locally on your machine. To use these you will need to follow these steps:
-1.
+1. Do this
 
 
 ## OpenAI
