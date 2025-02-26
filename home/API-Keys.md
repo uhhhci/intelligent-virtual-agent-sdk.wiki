@@ -5,7 +5,15 @@ For different services this package utilizes, you will need different API keys. 
 
 ## Running STT and LLM locally
 The project supports a version of STT and an LMM that can run locally on your machine. To use these you will need to follow these steps:
-1. Do this
+1. Make sure you have these packages installed:
+- [Whisper](https://github.com/Macoron/whisper.unity)
+- [GPT4All](https://github.com/Macoron/gpt4all.unity)
+2. Make sure your scene has the BasicServiceTemplate.
+3. Rightclick the BasicServiceTemplate Gameobject and create two empty children Gameobjects. Name them "LocalLLM" and "WhisperSST".
+4. Add the `LlmManager.cs` and `LocalLLMWrapper.cs` scripts to the LocalLLM object and assign the LocalLLM as the manager in the wrapper.
+5. Add the `WhisperManager.cs `and the `WhisperSST.cs` scripts to the WhisperSST object, and assign the Microphone Manager and the Whisper Manager.
+6. TBA
+
 
 
 ## OpenAI
