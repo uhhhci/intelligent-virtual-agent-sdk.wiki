@@ -5,6 +5,7 @@ To switch between services, change them in the `ConversationalAgent.cs` script o
 ## UHAM
 
 ## Running STT and LLM locally
+##### Beware that this is an experimental feature and will perform much worse than the basic UHAM-conntected services!
 The project supports a version of STT and an LMM that can run locally on your machine. To use these you will need to follow these steps:
 1. Make sure you have these packages installed:
 - [Whisper](https://github.com/Macoron/whisper.unity)
