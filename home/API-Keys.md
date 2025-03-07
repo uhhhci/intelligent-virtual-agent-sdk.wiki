@@ -2,8 +2,6 @@
 For different services this package utilizes, you will need different API keys. On this page, you can read how to obtain them and where to add them in the package for the services to run correctly.
 To switch between services, change them in the `ConversationalAgent.cs` script of the agent in Unity.
 
-## UHAM
-
 ## Running STT and LLM locally
 ##### Beware that this is an experimental feature and will perform worse than the basic UHAM-conntected services!
 The project supports a version of STT and an LMM that can run locally on your machine. To use these you will need to follow these steps:
@@ -17,6 +15,7 @@ The project supports a version of STT and an LMM that can run locally on your ma
 6. Download the models and add them to their according folder (more information can be found on the respective GitHub pages: [Whisper](https://github.com/Macoron/whisper.unity) and [GPT4All](https://github.com/Macoron/gpt4all.unity)).
 
 
+##UHAM
 
 ## OpenAI
 1. Get an [OpenAI account](https://platform.openai.com/signup) or make sure you can log into your existing account.
