@@ -35,6 +35,7 @@ The project supports a version of STT and an LMM that can run locally on your ma
 8. Go to the "keys" tap of your created service account and add a key using JSON format.
 9. Download the created API key to your computer.
 
+## Other
 
 ### ElevenLabs
 TBA
