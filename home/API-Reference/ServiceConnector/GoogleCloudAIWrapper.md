@@ -1,3 +1,6 @@
+---
+title: GoogleCloudAIWrapper (Experimental)
+---
 ### GoogleCloudAIWrapper Class
 
 The `GoogleCloudAIWrapper` class manages interactions with the Google Cloud AI Gemini API for both text and image-based requests. It handles sending prompts to the API, processing responses, and managing the HTTP client.
