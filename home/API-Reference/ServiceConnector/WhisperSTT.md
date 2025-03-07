@@ -1,3 +1,6 @@
+---
+title: WhisperSTT  (Experimental)
+---
 ## WhisperSTT
 The `WhisperSTT` class handles the recording of audio using a selected microphone and transcribes the recorded audio using the Whisper model (running locally). It integrates with the WhisperManager (from the [Whisper unity package](https://github.com/Macoron/whisper.unity)) for transcription and [MicrophoneManager](https://git.informatik.uni-hamburg.de/presence/internal/ivh-sdk/packages/ivh-sdk-core/-/wikis/ServiceConnector/MicrophoneManager) for microphone management.
 
