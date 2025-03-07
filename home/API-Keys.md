@@ -2,7 +2,7 @@
 For different services this package utilizes, you will need different API keys. On this page, you can read how to obtain them and where to add them in the package for the services to run correctly.
 To switch between services, change them in the `ConversationalAgent.cs` script of the agent in Unity.
 
-## Running STT and LLM locally
+### Running STT and LLM locally
 ##### Beware that this is an experimental feature and will perform worse than the basic UHAM-conntected services!
 The project supports a version of STT and an LMM that can run locally on your machine. To use these you will need to follow these steps:
 1. Make sure you have these packages installed:
@@ -17,14 +17,14 @@ The project supports a version of STT and an LMM that can run locally on your ma
 
 ## UHAM
 
-## OpenAI
+### OpenAI
 1. Get an [OpenAI account](https://platform.openai.com/signup) or make sure you can log into your existing account.
 2. Login to the Account and set up your [billing information](https://platform.openai.com/settings/organization/billing/overview).
 3. In your Profile, go to [User API keys](https://platform.openai.com/settings/profile?tab=api-keys) and create a new secret key.
 4. Copy the created API key and save it to your computer (you won't be able to copy or see it again).
 
 
-## Google Cloud
+### Google Cloud
 1. Get a [Google account](https://www.google.com/intl/de/account/about/) or make sure you can log into your existing account.
 2. Login to the [Google Cloud console](https://console.cloud.google.com) using your Google account.
 3. Go to the [project selector page](https://console.cloud.google.com/projectselector2/home)
@@ -36,9 +36,11 @@ The project supports a version of STT and an LMM that can run locally on your ma
 9. Download the created API key to your computer.
 
 
-## ElevenLabs
+### ElevenLabs
 TBA
-## AzureSpeech
+
+### AzureSpeech
 TBA
-## Gemini
+
+### Gemini
 TBA
