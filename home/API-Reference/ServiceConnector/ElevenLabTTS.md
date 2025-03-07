@@ -1,3 +1,6 @@
+---
+title: ElevenLabTTS (Experimental)
+---
 ### ElevenLabTTS Class
 
 The `ElevenLabTTS` class handles text-to-speech conversion using the Eleven Labs API. It sends text to the API and plays the generated audio using Unity's `AudioSource`.
