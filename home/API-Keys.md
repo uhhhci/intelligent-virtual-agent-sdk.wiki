@@ -15,7 +15,7 @@ The project supports a version of STT and an LMM that can run locally on your ma
 6. Download the models and add them to their according folder (more information can be found on the respective GitHub pages: [Whisper](https://github.com/Macoron/whisper.unity) and [GPT4All](https://github.com/Macoron/gpt4all.unity)).
 
 
-##UHAM
+## UHAM
 
 ## OpenAI
 1. Get an [OpenAI account](https://platform.openai.com/signup) or make sure you can log into your existing account.
