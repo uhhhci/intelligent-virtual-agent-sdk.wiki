@@ -1,3 +1,6 @@
+---
+title: AzureSpeech (Experimental)
+---
 ### AzureSpeech Class
 
 The `AzureSpeech` class handles text-to-speech conversion using Microsoft's Cognitive Services Speech SDK. It integrates with Unity's `AudioSource` to play the synthesized speech.
