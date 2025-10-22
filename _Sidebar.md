@@ -1,8 +1,60 @@
 <ul>
-  <li>Top level page
+  <li>home
     <ul>
-      <li>Sub-page</li>
-      <li>Sub-page two</li>
+      <li>API Keys</li>
+      <li>API Reference
+        <ul>
+          <li>Actions
+            <ul>
+              <li>AgentAction</li>
+              <li>AgentBodyMotionController</li>
+              <li>AgentCognitiveState</li>
+              <li>AgentFacialAnimation</li>
+              <li>AgentFacialExpressionAnimator</li>
+              <li>AgentStaticExpressionManager</li>
+              <li>AnimationControllerSetup</li>
+              <li>CharacterBlinkBehavior</li>
+            </ul>
+          </li>
+          <li>IntelligentVirtualAgent
+            <ul>
+              <li>AgentBase</li>
+              <li>ConversationalAgent</li>
+              <li>IntelligentVirtualAgentConfigurator</li>
+              <li>SimpleChatBehaviour</li>
+            </ul>
+          </li>
+          <li>ServiceConnector
+            <ul>
+              <li>AzureSpeech</li>
+              <li>CloudServiceManager</li>
+            </ul>
+          </li>
+        </ul>
+      </li>
     </ul>
-</li>
+  </li>
+  <li>API Reference
+    <ul>
+      <li>ServiceConnector
+        <ul>
+          <li>ElevenLabTTS</li>
+          <li>GoogleCloudAIWrapper</li>
+          <li>LanguageModelConnection</li>
+          <li>LocalLLMWrapper</li>
+          <li>MicrophoneManager</li>
+          <li>OllamaWrapper</li>
+          <li>OpenAIWrapper</li>
+          <li>ServiceConnectorManager</li>
+          <li>SpeechToTextConnection</li>
+          <li>TextToSpeechConnection</li>
+          <li>WebsocketConnection</li>
+          <li>WhisperSTT</li>
+        </ul>
+      </li>
+      <li>SmartAvatar</li>
+    </ul>
+  </li>
+  <li>Development</li>
+  <li>Installation</li>
 </ul>
