@@ -1,5 +1,5 @@
 <ul>
-  <li>home
+  <li>Home
     <ul>
       <li>API Keys</li>
       <li>API Reference
@@ -42,11 +42,12 @@
               <li>WhisperSTT</li>
             </ul>
           </li>
+          <li>SmartAvatar</li>
         </ul>
       </li>
-      <li>SmartAvatar</li>
+      <li>Development</li>
+      <li>Installation</li>
     </ul>
   </li>
-  <li>Development</li>
-  <li>Installation</li>
 </ul>
+
