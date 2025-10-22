@@ -28,28 +28,20 @@
             <ul>
               <li>AzureSpeech</li>
               <li>CloudServiceManager</li>
+              <li>ElevenLabTTS</li>
+              <li>GoogleCloudAIWrapper</li>
+              <li>LanguageModelConnection</li>
+              <li>LocalLLMWrapper</li>
+              <li>MicrophoneManager</li>
+              <li>OllamaWrapper</li>
+              <li>OpenAIWrapper</li>
+              <li>ServiceConnectorManager</li>
+              <li>SpeechToTextConnection</li>
+              <li>TextToSpeechConnection</li>
+              <li>WebsocketConnection</li>
+              <li>WhisperSTT</li>
             </ul>
           </li>
-        </ul>
-      </li>
-    </ul>
-  </li>
-  <li>API Reference
-    <ul>
-      <li>ServiceConnector
-        <ul>
-          <li>ElevenLabTTS</li>
-          <li>GoogleCloudAIWrapper</li>
-          <li>LanguageModelConnection</li>
-          <li>LocalLLMWrapper</li>
-          <li>MicrophoneManager</li>
-          <li>OllamaWrapper</li>
-          <li>OpenAIWrapper</li>
-          <li>ServiceConnectorManager</li>
-          <li>SpeechToTextConnection</li>
-          <li>TextToSpeechConnection</li>
-          <li>WebsocketConnection</li>
-          <li>WhisperSTT</li>
         </ul>
       </li>
       <li>SmartAvatar</li>
