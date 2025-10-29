@@ -1,5 +1,3 @@
-## WhisperSTT
-
 The `WhisperSTT` class handles the recording of audio using a selected microphone and transcribes the recorded audio using the Whisper model (running locally). It integrates with the `WhisperManager` (from the [Whisper unity package](https://github.com/Macoron/whisper.unity)) for transcription and `MicrophoneManager` for microphone management.
 
 ### Delegates
