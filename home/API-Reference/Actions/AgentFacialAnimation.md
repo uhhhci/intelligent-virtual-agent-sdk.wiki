@@ -1,59 +1,108 @@
-### AgentFacialAnimation Class
-
-The `AgentFacialAnimation` class defines various facial animations that an intelligent virtual agent can perform. These animations include emotional expressions and cognitive states. Each animation is represented as a subclass of `AgentFacialAnimation`.
+An abstract base class for defining facial animations. It provides common properties and methods for triggering animations on an `Animator` and converting the action to a `GPTToolItem`.
 
 ### Properties
-- `Name` (string): The name of the animation.
-- `Description` (string): A description of the animation.
-- `Categories` (List<string>): The categories to which the animation belongs.
-- `Parameters` (Dictionary<string, (string type, string propertyDescription, string[] enumValues)>): The parameters required for the animation.
+- `Name` (string): The name of the animation (e.g., "AmusedSmiling").
+- `Description` (string): A brief description of what the animation represents.
+- `Categories` (List<string>): A list of categories the animation belongs to.
+- `Parameters` (Dictionary<...>): A dictionary defining parameters for the animation.
 
 ### Methods
 
-| Method                          | Description                                      |
-|---------------------------------|--------------------------------------------------|
-| `AgentFacialAnimation(string name, string description, List<string> categories)` | Constructor for the `AgentFacialAnimation` class. Initializes the animation with a name, description, and categories. |
-| `TriggerSimpleAnimation(Animator animator)` | Triggers the animation associated with the action. |
-| `StoppAnimationTrigger(Animator animator)` | Stops the animation trigger associated with the action. |
-| `ToGPTToolItem()`               | Converts the animation to a `GPTToolItem` for use with GPT models. |
+| Method | Description |
+| :--- | :--- |
+| `AgentFacialAnimation(string name, string description, List<string> categories)` | (Protected) Constructor to initialize the base properties. |
+| `TriggerSimpleAnimation(Animator animator)` | Sets a trigger on the provided `Animator` using the class's full name. |
+| `StoppAnimationTrigger(Animator animator)` | Resets the trigger on the provided `Animator`. (Note: "Stopp" is the spelling used in the code). |
+| `ToGPTToolItem()` | Converts the animation's properties into a `GPTToolItem` format for use with language models. |
 
-### Nested Classes
+---
 
-| Class                          | Description                                      |
-|--------------------------------|--------------------------------------------------|
-| `Bewildered`                   | Represents a facial animation where the agent expresses bewilderment. |
-| `Confused`                     | Represents a facial animation where the agent expresses confusion. |
-| `Daydream`                     | Represents a facial animation where the agent appears to be daydreaming. |
-| `Disagree`                     | Represents a facial animation where the agent shows disagreement. |
-| `Disbelief`                    | Represents a facial animation where the agent shows disbelief. |
-| `Disgust`                      | Represents a facial animation where the agent expresses disgust. |
-| `Dislike`                      | Represents a facial animation where the agent shows dislike. |
-| `Displeased`                   | Represents a facial animation where the agent shows displeasure. |
-| `EnergeticSmile`               | Represents a facial animation where the agent smiles energetically. |
-| `Explore`                      | Represents a facial animation where the agent looks around curiously. |
-| `Frightened`                   | Represents a facial animation where the agent shows fear. |
-| `GladSmiling`                  | Represents a facial animation where the agent smiles warmly. |
-| `GrievedLowerHead`             | Represents a facial animation where the agent lowers their head in grief. |
-| `HeadTiltForward`              | Represents a facial animation where the agent tilts their head forward. |
-| `HelplesslySighed`             | Represents a facial animation where the agent sighs helplessly. |
-| `Incredulous`                  | Represents a facial animation where the agent shows incredulity. |
-| `InterestedHeadTilt`           | Represents a facial animation where the agent tilts their head in interest. |
-| `Satisfied`                    | Represents a facial animation where the agent shows satisfaction. |
-| `ShowingDisbeliefPositiveWay`  | Represents a facial animation where the agent shows positive disbelief. |
-| `SlightlyShyLowerHead`         | Represents a facial animation where the agent lowers their head shyly. |
-| `AngryStare`                   | Represents a facial animation where the agent shows anger. |
-| `Annoyed`                      | Represents a facial animation where the agent shows annoyance. |
-| `LookAroundNervous`            | Represents a facial animation where the agent looks around nervously. |
-| `ScaredDisturbed`              | Represents a facial animation where the agent shows fear or disturbance. |
-| `Resentful`                    | Represents a facial animation where the agent shows resentment. |
-| `Irritated`                    | Represents a facial animation where the agent shows irritation. |
-| `Surprised`                    | Represents a facial animation where the agent shows surprise. |
-| `SmirkAndRaiseEyeBrow`         | Represents a facial animation where the agent smirks and raises an eyebrow. |
-| `Contempt`                     | Represents a facial animation where the agent shows contempt. |
-| `NodSurely`                    | Represents a facial animation where the agent nods firmly. |
+### AgentCognitiveState Class (Abstract)
 
-### Static Methods
+An abstract base class for defining cognitive states. It shares an identical structure to `AgentFacialAnimation` but is intended for a different category of actions.
 
-| Method                          | Description                                      |
-|---------------------------------|--------------------------------------------------|
-| `GetAvailableActions()`         | Uses reflection to get all available `AgentFacialAnimation` subclasses and returns them as a list. |
+### Properties
+- `Name` (string): The name of the state.
+- `Description` (string): A brief description of the state.
+- `Categories` (List<string>): A list of categories the state belongs to.
+- `Parameters` (Dictionary<...>): A dictionary defining parameters for the state.
+
+### Methods
+
+| Method | Description |
+| :--- | :--- |
+| `AgentCognitiveState(string name, string description, List<string> categories)` | (Protected) Constructor to initialize the base properties. |
+| `TriggerSimpleAnimation(Animator animator)` | Sets a trigger on the provided `Animator` using the class's full name. |
+| `StoppAnimationTrigger(Animator animator)` | Resets the trigger on the provided `Animator`. (Note: "Stopp" is the spelling used in the code). |
+| `ToGPTToolItem()` | Converts the state's properties into a `GPTToolItem` format. |
+
+---
+
+### AgentFacialAnimation Subclasses
+
+These are concrete implementations of `AgentFacialAnimation`, each representing a specific expression. (Note: Commented-out classes from the file are omitted.)
+
+#### Positive Animations
+| Class | Description |
+| :--- | :--- |
+| `AmusedSmiling` | An IVA expressing amusement with a cheerful smile... |
+| `ConfidentAndSmile` | An IVA expressing confidence with a warm smile... |
+| `EnergeticSmile` | An IVA smiling broadly and showing lively body language... |
+| `GladSmiling` | An IVA smiling warmly, conveying happiness and contentment. |
+| `Satisfied` | An IVA smiling softly with a contented posture... |
+| `TouchingSmile` | An IVA smiling softly with a touched facial expression... |
+| `ShowingCompassionExpression` | An IVA expressing compassion with a soft gaze... |
+| `ShowingDisbeliefPositiveWay` | An IVA expressing positive disbelief... |
+| `SlightlyShyLowerHead` | An IVA lowering their head slightly and smiling shyly... |
+| `NodSurely` | An IVA nodding firmly, conveying certainty or agreement. |
+
+#### Negative Animations
+| Class | Description |
+| :--- | :--- |
+| `Disagree` | An IVA shaking their head slightly... |
+| `Disgust` | An IVA wrinkling their nose and curling their lip... |
+| `Dislike` | An IVA shaking their head and frowning slightly... |
+| `Frightened` | An IVA widening their eyes and stepping back slightly... |
+| `GrievedLowerHead` | An IVA lowering their head and showing a sorrowful expression... |
+| `HelplesslySighed` | An IVA sighing with a slight shrug... |
+| `AngryStare` | An IVA expressing anger with a stern stare... |
+| `Annoyed` | An IVA expressing annoyance with a slight frown... |
+| `ScaredDisturbed` | An IVA backing away slightly with widened eyes... |
+| `Resentful` | An IVA frowning slightly with a tense posture... |
+| `Irritated` | An IVA furrowing their brow and tapping their foot... |
+| `Contempt` | An IVA expressing contempt with a curled lip... |
+
+#### Neutral & Surprise Animations
+| Class | Description |
+| :--- | :--- |
+| `Bewildered` | An IVA expressing bewilderment by raising both eyebrows... |
+| `ConfusedUnhappy` | An IVA expressing confusion with a furrowed brow... |
+| `Daydream` | An IVA staring off into the distance... |
+| `Disbelief` | An IVA raising an eyebrow and leaning slightly backward... |
+| `Explore` | An IVA looking around curiously... |
+| `Incredulous` | An IVA widening their eyes and raising their brows... |
+| `InterestedHeadTilt` | An IVA tilting their head slightly... |
+| `SmirkAndRaiseEyeBrow` | An IVA smirking and raising one eyebrow... |
+| `HeadTiltForward` | An IVA tilting their head forward slightly... |
+
+---
+
+### AgentFacialAnimations Class (Static)
+
+A static helper class used to discover all available facial animations.
+
+### Methods
+| Method | Description |
+| :--- | :--- |
+| `GetAvailableActions()` | (Static) Uses reflection to find and instantiate all classes that inherit from `AgentFacialAnimation`, returning them as a list. |
+
+---
+
+### AgentCognitiveStates Class (Static)
+
+A static helper class used to discover all available cognitive states.
+
+### Methods
+| Method | Description |
+| :--- | :--- |
+| `GetAvailableActions()` | (Static) Uses reflection to find and instantiate all classes that inherit from `AgentCognitiveState`. (Note: No concrete subclasses are defined in this file, so this will return an empty list). |
