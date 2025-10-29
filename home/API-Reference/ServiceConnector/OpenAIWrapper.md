@@ -1,8 +1,3 @@
----
-title: OpenAIWrapper (Experimental)
----
-### OpenAIWrapper Class
-
 The `OpenAIWrapper` class manages interactions with the OpenAI API for both text and image-based requests. It handles sending prompts to the OpenAI API, processing responses, and managing conversation history.
 
 ### Properties
