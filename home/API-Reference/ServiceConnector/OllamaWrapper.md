@@ -1,8 +1,3 @@
----
-title: OllamaWrapper (Experimental)
----
-### OllamaWrapper Class
-
 The `OllamaWrapper` class manages interactions with the Ollama API for sending text-based requests and receiving responses. It handles the setup of the HTTP client, sending requests, and processing responses.
 
 ### Properties
