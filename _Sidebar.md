@@ -26,6 +26,7 @@
           </li>
           <li><a href="https://github.com/uhhhci/intelligent-virtual-agent-sdk/wiki/ServiceConnector">ServiceConnector</a>
             <ul>
+              <li><a href="https://github.com/uhhhci/intelligent-virtual-agent-sdk/wiki/AvatarPlaybackCommand">AvatarPlaybackCommand</a></li>
               <li><a href="https://github.com/uhhhci/intelligent-virtual-agent-sdk/wiki/AzureSpeech">AzureSpeech</a></li>
               <li><a href="https://github.com/uhhhci/intelligent-virtual-agent-sdk/wiki/CloudServiceManager">CloudServiceManager</a></li>
               <li><a href="https://github.com/uhhhci/intelligent-virtual-agent-sdk/wiki/ElevenLabTTS">ElevenLabTTS</a></li>
