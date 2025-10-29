@@ -21,6 +21,7 @@
               <li><a href="https://github.com/uhhhci/intelligent-virtual-agent-sdk/wiki/AgentBase">AgentBase</a></li>
               <li><a href="https://github.com/uhhhci/intelligent-virtual-agent-sdk/wiki/ConversationalAgent">ConversationalAgent</a></li>
               <li><a href="https://github.com/uhhhci/intelligent-virtual-agent-sdk/wiki/IntelligentVirtualAgentConfigurator">IntelligentVirtualAgentConfigurator</a></li>
+              <li><a href="https://github.com/uhhhci/intelligent-virtual-agent-sdk/wiki/RealisticGazeContingentAgent">RealisticGazeContingentAgent</a></li>
               <li><a href="https://github.com/uhhhci/intelligent-virtual-agent-sdk/wiki/SimpleChatBehaviour">SimpleChatBehaviour</a></li>
             </ul>
           </li>
