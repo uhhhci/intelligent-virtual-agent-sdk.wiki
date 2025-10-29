@@ -11,7 +11,7 @@ More detailed information can be found on the [Installation wiki page](https://g
 
 
 ## API Reference
-The full detailed documentation of the package and its classes can be found on their respective wiki pages.
+The full detailed documentation of the package and its classes can be found on their respective wiki pages. You can find the individual classes in the custom sidebar or via the search field under "Pages" -> "Find a page...".
 
 ## Contributing
 For information on how to develop for the package, see:
