@@ -1,5 +1,3 @@
-### ServiceConnectorManager
-
 The `ServiceConnectorManager` class is a singleton that manages the connections to various service connector components, including [speech-to-text](https://git.informatik.uni-hamburg.de/presence/internal/ivh-sdk/packages/ivh-sdk-core/-/wikis/Documentation/API-Reference/ServiceConnector/SpeechToTextConnection), [text-to-speech](https://git.informatik.uni-hamburg.de/presence/internal/ivh-sdk/packages/ivh-sdk-core/-/wikis/Documentation/API-Reference/ServiceConnector/TextToSpeechConnection), [language model](https://git.informatik.uni-hamburg.de/presence/internal/ivh-sdk/packages/ivh-sdk-core/-/wikis/Documentation/API-Reference/ServiceConnector/LanguageModelConnection), and [WebSocket](https://git.informatik.uni-hamburg.de/presence/internal/ivh-sdk/packages/ivh-sdk-core/-/wikis/Documentation/API-Reference/ServiceConnector/WebsocketConnection) connections.
 
 ### Properties
