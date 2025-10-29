@@ -1,5 +1,3 @@
-### TextToSpeechConnection Class
-
 The `TextToSpeechConnection` class handles the conversion of text to speech using a specified voice and communicates with a text-to-speech (TTS) API. It manages requesting audio generation, retrieving audio by ID, and handling the resulting `AudioClip`.
 
 ### Properties
