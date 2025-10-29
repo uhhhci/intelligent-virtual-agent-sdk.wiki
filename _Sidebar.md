@@ -14,6 +14,8 @@
               <li><a href="https://github.com/uhhhci/intelligent-virtual-agent-sdk/wiki/AgentStaticExpressionManager">AgentStaticExpressionManager</a></li>
               <li><a href="https://github.com/uhhhci/intelligent-virtual-agent-sdk/wiki/AnimationControllerSetup">AnimationControllerSetup</a></li>
               <li><a href="https://github.com/uhhhci/intelligent-virtual-agent-sdk/wiki/CharacterBlinkBehavior">CharacterBlinkBehavior</a></li>
+              <li><a href="https://github.com/uhhhci/intelligent-virtual-agent-sdk/wiki/EmotionHandler">EmotionHandler</a></li>
+              <li><a href="https://github.com/uhhhci/intelligent-virtual-agent-sdk/wiki/EyeGazeController">EyeGazeController</a></li>
             </ul>
           </li>
           <li><a href="https://github.com/uhhhci/intelligent-virtual-agent-sdk/wiki/IntelligentVirtualAgent">IntelligentVirtualAgent</a>
