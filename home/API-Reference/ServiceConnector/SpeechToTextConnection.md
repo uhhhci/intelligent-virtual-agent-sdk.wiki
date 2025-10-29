@@ -1,5 +1,3 @@
-## SpeechToTextConnection
-
 The `SpeechToTextConnection` class handles the recording of audio using a selected microphone and transcribes the recorded audio using a WebSocket connection. It integrates with the `MicrophoneManager` for microphone management and `WebsocketConnection` for transcription.
 
 ### Delegates
