@@ -8,7 +8,6 @@
             <ul>
               <li><a href="https://github.com/uhhhci/intelligent-virtual-agent-sdk/wiki/AgentAction">AgentAction</a></li>
               <li><a href="https://github.com/uhhhci/intelligent-virtual-agent-sdk/wiki/AgentBodyMotionController">AgentBodyMotionController</a></li>
-              <li><a href="https://github.com/uhhhci/intelligent-virtual-agent-sdk/wiki/AgentCognitiveState">AgentCognitiveState</a></li>
               <li><a href="https://github.com/uhhhci/intelligent-virtual-agent-sdk/wiki/AgentFacialAnimation">AgentFacialAnimation</a></li>
               <li><a href="https://github.com/uhhhci/intelligent-virtual-agent-sdk/wiki/AgentFacialExpressionAnimator">AgentFacialExpressionAnimator</a></li>
               <li><a href="https://github.com/uhhhci/intelligent-virtual-agent-sdk/wiki/AgentStaticExpressionManager">AgentStaticExpressionManager</a></li>
