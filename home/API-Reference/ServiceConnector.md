@@ -1,15 +1,2 @@
 # ServiceConnector
-The package uses different services for Text-to-Speech (TTS), prompting a Large Language Model (LLM) and Speech-to-Text (STT). This part of the Wiki documents the scripts that are used for connecting to these services:
-- [AzureSpeech](https://git.informatik.uni-hamburg.de/presence/internal/ivh-sdk/packages/ivh-sdk-core/-/wikis/home/API-Reference/ServiceConnector/AzureSpeech)
-- [CloudServiceManager](https://git.informatik.uni-hamburg.de/presence/internal/ivh-sdk/packages/ivh-sdk-core/-/wikis/home/API-Reference/ServiceConnector/CloudServiceManager)
-- [ElevenLabTTS](https://git.informatik.uni-hamburg.de/presence/internal/ivh-sdk/packages/ivh-sdk-core/-/wikis/home/API-Reference/ServiceConnector/ElevenLabTTS)
-- [GoogleCloudAIWrapper](https://git.informatik.uni-hamburg.de/presence/internal/ivh-sdk/packages/ivh-sdk-core/-/wikis/home/API-Reference/ServiceConnector/GoogleCloudAIWrapper)
-- [LanguageModelConnection](https://git.informatik.uni-hamburg.de/presence/internal/ivh-sdk/packages/ivh-sdk-core/-/wikis/home/API-Reference/ServiceConnector/LanguageModelConnection)
-- [LocalLLMWrapper](https://git.informatik.uni-hamburg.de/presence/internal/ivh-sdk/packages/ivh-sdk-core/-/wikis/home/API-Reference/ServiceConnector/LocalLLMWrapper)
-- [MicrophoneManager](https://git.informatik.uni-hamburg.de/presence/internal/ivh-sdk/packages/ivh-sdk-core/-/wikis/home/API-Reference/ServiceConnector/MicrophoneManager)
-- [OllamaWrapper](https://git.informatik.uni-hamburg.de/presence/internal/ivh-sdk/packages/ivh-sdk-core/-/wikis/home/API-Reference/ServiceConnector/OllamaWrapper)
-- [ServiceConnectorManager](https://git.informatik.uni-hamburg.de/presence/internal/ivh-sdk/packages/ivh-sdk-core/-/wikis/home/API-Reference/ServiceConnector/ServiceConnectorManager)
-- [SpeechToTextConnection](https://git.informatik.uni-hamburg.de/presence/internal/ivh-sdk/packages/ivh-sdk-core/-/wikis/home/API-Reference/ServiceConnector/SpeechToTextConnection)
-- [TextToSpeechConnection](https://git.informatik.uni-hamburg.de/presence/internal/ivh-sdk/packages/ivh-sdk-core/-/wikis/home/API-Reference/ServiceConnector/TextToSpeechConnection)
-- [WebsocketConnection](https://git.informatik.uni-hamburg.de/presence/internal/ivh-sdk/packages/ivh-sdk-core/-/wikis/home/API-Reference/ServiceConnector/WebsocketConnection)
-- [WhisperSTT](https://git.informatik.uni-hamburg.de/presence/internal/ivh-sdk/packages/ivh-sdk-core/-/wikis/home/API-Reference/ServiceConnector/WhisperSTT)
+The package uses different services for Text-to-Speech (TTS), prompting a Large Language Model (LLM) and Speech-to-Text (STT). This part of the Wiki documents the scripts that are used for connecting to these services.
