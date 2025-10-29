@@ -1,5 +1,3 @@
-### WebsocketConnection Class
-
 The `WebsocketConnection` class manages the WebSocket connection for sending and receiving audio and chat data. It handles the connection lifecycle, sending audio data, and processing transcription and chat results.
 
 ### Properties
