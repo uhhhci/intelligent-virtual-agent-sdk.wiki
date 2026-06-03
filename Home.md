@@ -5,9 +5,9 @@ The Intelligent Virtual Human SDK Core is a toolkit for creating and managing in
 ## Setup
 
 For brief installation and getting started instructions, see:
-- [Package README](https://github.com/uhhhci/intelligent-virtual-agent-sdk)
+- [Package README](../)
 
-More detailed information can be found on the [Installation wiki page](https://github.com/uhhhci/intelligent-virtual-agent-sdk/wiki/Installation).
+More detailed information can be found on the [Installation wiki page](Installation).
 
 
 ## API Reference
@@ -15,4 +15,4 @@ The full detailed documentation of the package and its classes can be found on t
 
 ## Contributing
 For information on how to develop for the package, see:
-[How to develop for Intelligent Virtual Human SDK packages](https://github.com/uhhhci/intelligent-virtual-agent-sdk/wiki/Development)
+[How to develop for Intelligent Virtual Human SDK packages](Development)
